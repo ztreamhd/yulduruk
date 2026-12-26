@@ -14,7 +14,8 @@
     "News": 1
   },
   "by_country": {
-    "UK": 19
+    "UK": 18,
+    "NG": 1
   },
   "individual_channels": [
     {
@@ -53,13 +54,13 @@
       "quality": "1080p"
     },
     {
-      "name": "Unknown",
-      "file": "channels/unknown.m3u8",
+      "name": "\u0422\u0435\u043b\u0435\u043a\u0430\u043d\u0430\u043b 11",
+      "file": "channels/\u0442\u0435\u043b\u0435\u043a\u0430\u043d\u0430\u043b_11.m3u8",
       "quality": "1080p"
     },
     {
-      "name": "Unknown",
-      "file": "channels/unknown.m3u8",
+      "name": "\u0424\u0430\u043a\u0442\u0438 ICTV",
+      "file": "channels/\u0444\u0430\u043a\u0442\u0438_ictv.m3u8",
       "quality": "1080p"
     },
     {
@@ -73,18 +74,18 @@
       "quality": "1080p"
     },
     {
-      "name": "Unknown",
-      "file": "channels/unknown.m3u8",
+      "name": "RTVE Noticias",
+      "file": "channels/rtve_noticias.m3u8",
       "quality": "1080p"
     },
     {
-      "name": "Unknown",
-      "file": "channels/unknown.m3u8",
+      "name": "Channels Television",
+      "file": "channels/channels_television.m3u8",
       "quality": "1080p"
     },
     {
-      "name": "Unknown",
-      "file": "channels/unknown.m3u8",
+      "name": "Telewizja Republika",
+      "file": "channels/telewizja_republika.m3u8",
       "quality": "1080p"
     },
     {
@@ -93,8 +94,8 @@
       "quality": "1080p"
     },
     {
-      "name": "Unknown",
-      "file": "channels/unknown.m3u8",
+      "name": "earthTV",
+      "file": "channels/earthtv.m3u8",
       "quality": "1080p"
     },
     {
